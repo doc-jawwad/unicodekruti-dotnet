@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <PackageId>UnicodeKruti</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Jawwad Ahmad</Authors>
+    <Description>Convert Hindi text between Unicode and KrutiDev 010. Free online converter at unicodekruti.com</Description>
+    <PackageProjectUrl>https://unicodekruti.com/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/doc-jawwad/unicodekruti-dotnet</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageTags>krutidev;unicode;hindi;devanagari;font-converter</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="\"/>
+  </ItemGroup>
+</Project>
